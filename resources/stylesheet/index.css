@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica;
+    font-size: 22px;
+    color:seashell;
+    background-color: black;
+    opacity: 0.9;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  top:69px;
+}   
+
+/* Navigation */
+
+.navbar {
+    height: 69px;
+    width: 100%;
+    border-bottom: 1px solid seashell;
+    position: fixed;
+    z-index: 1;
+    display: inline-flex;
+    justify-content: space-between;
+    background-color: black;
+
+}
+
+.navbar ul {
+    display: inline-flex;
+}
+
+.navbar li {
+    display: inline-block;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: underline;
+    color: seashell;
+    padding: 10px;
+}
+
+.logo {
+    height: 50px;
+    margin:10px;
+}
+
+.jumbotron {
+    height: 700px;
+    width: 1200px;
+    background-image: url('../images/img-mission-background.jpg');
+    background-size: cover;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .jumbotron {
+  width: 1200px;
+  height: 700px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+#mission {
+    width: 100%;
+    text-align: center;
+    background-color: black;
+}
+
+
+#feat-tea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1000px;
+}
+
+.tea-subtitle {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* .tea-types {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 1000px;
+    text-align: center;
+    gap: 30px;
+} */
+
+.tea-types {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* clean spacing */
+  width: 1000px;
+}
+
+
+.place-card img{
+    width: 300px;
+    height: 200px;
+}
+
+.place-card h3{
+    margin-top: 10px;
+    text-align: center;
+}
+
+#location {
+    width: 1200px;
+    height: 550px;
+    margin: 10px auto;
+    background-image: url('../images/img-locations-background.jpg');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* width: 1200px; */
+    /* margin: 0 auto; */
+    gap: 40px;
+    margin-top: 15px;
+}
+
+.address {
+    background-color: black;
+    opacity: 1;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact {
+    height: 200px;
+    text-align: center;
+}
+
+footer {
+    text-align: left;
+    margin-left: 20px;
+}
